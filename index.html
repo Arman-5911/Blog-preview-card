@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    /* background-color: yellow; */
+  }
+  body{
+    background-color: #f4d04e;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .card{
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    box-shadow: 10px 10px 0px black;
+  }
+  .card-img{
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 15px;
+  }
+  .author img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.tag{
+  background-color: #f4d04e;
+  /* align-items: center; */
+  border-radius: 5px;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+.date{
+  margin-bottom: 10px;
+  color: green;
+  font-size: 14px;
+}
+h1{
+  font-size: 20px;
+  margin-bottom: 10px;
+
+}
+.description{
+  color:#555;
+  font-size: 14px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.author{
+  display: flex;
+align-items: center;
+gap: 10px
+;
+}
+.card:hover{
+  transform: scale(1.05 );
+  transition-duration: 0.35s;
+}
+
+</style>
+  
+<body>
+   <section class="container">
+    
+    <div class="card">
+      <img src="https://media.licdn.com/dms/image/v2/D5612AQFjHt4B6KrXaQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1681327776406?e=2147483647&v=beta&t=-ftOHvaveyQh1tGJ9_KDMKJBnvhneYu_pkZRYaWmyJw" alt="image" class="card-img">
+
+      <span class="tag">Learning</span>
+
+      <p class="date">Published 21 Dec 2023</p>
+
+      <h1>HTML & CSS foundations</h1>
+
+      <p class="description">
+        These languages are the backbone of every website, defining structure,
+        content, and presentation.
+      </p>
+
+      <div class="author">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_pfp.jpg" alt="pfp">
+        <span>Greg Hooper</span>
+      </div>
+    </div>
+
+  </section>
+</body>
+</html>
